@@ -1,0 +1,4011 @@
+(kicad_pcb
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+	)
+	(setup
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 1)
+			(scaleselection 1)
+			(outputdirectory "")
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "19b82979-a738-4040-a465-3d7798f844ae")
+		(at 167.878125 103.584375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ca399f56-6be5-4dc4-9a64-09241aff059e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f57d7ff7-d299-42af-bda1-d7086684a373")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a1266eb-c876-46cb-afcb-a6a70f88a96f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4aa327e0-2111-4bcd-91d9-f7d7c616ed68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "b7534752-d1b8-4728-bb08-0fbaef68e82a")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "c6603bdf-5841-41c1-919c-9a5b0df52b65")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "9457180a-9e1c-4901-841b-273c81f84ccf")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "d2a4ee09-84a6-431f-8380-df5280198f05")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "bd6c9bcf-e420-48a0-8485-f33796eeac9c")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "8cfa9996-dc65-45b3-be67-19b31dcb0a18")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "58c84cad-334f-4fb7-a306-ae2e2b31b6ba")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b3ecf27b-d632-42f6-ac43-c2e5e48c76f0")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0589d4c0-c618-43df-9a13-ddeaced55310")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "28000e07-5111-4e14-8c72-c597f5d7df4b")
+		(at 129.778125 103.584375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5afb720f-0cd9-4cc6-9431-1f3e9ce71c15")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4865115f-7785-43a4-a5a8-2741824615f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02ba9d96-f2fc-4547-a8d6-00bbb89491dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b076ac47-6c45-4941-932a-67200599bcc5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "0a75125d-2860-4c0e-b659-83c0796a5f90")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "55648499-6588-4473-85eb-5001c0135c46")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "4ebb18b6-92e5-4344-a206-a5e024851d91")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "237bca27-6014-49c2-93cf-bd1854ef2a01")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f03d6eb4-f6d3-4fa7-b4b6-b9427f836e86")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "3d5acb32-e736-4f2e-b1d8-94e28d7347e9")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b5a44d2b-1e18-41bd-b771-ebbf8ceca2a0")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "fbbc1841-edea-48b8-b8df-193ed46e9d84")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e94d118f-fcd0-4c89-8713-16e0b9bedfc9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "2b181960-7920-4a71-8090-19dc2e36f183")
+		(at 91.678125 84.534375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "27deba25-f9ea-4235-9d36-3bf54347a38b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5ed739c-8e0c-4059-8c38-dc6e3e03ac9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8103237f-89db-4acb-8f7d-60f546fd6244")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b6f1871-85d5-46d9-8441-e38bd9cd2ec5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "20113ab2-91da-46b4-aa1f-ce0a17f4fe72")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "5d136fa4-a438-4d44-aebc-f42f572cefd5")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "ff9c60a9-5b37-4b79-96df-0d5dc7e51990")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "e4dc5449-af24-4c03-9595-d20c53f77f79")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "ad865cdd-4420-4461-9e63-bb1b98a68a54")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b5a4307f-0d22-400d-ac16-9b90236436a6")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "cc76eea9-70cd-4e5b-87d0-c5211930b784")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "8d790260-41be-4aec-8212-ed6e7e8a9aaa")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "bf5e7449-a8e2-41fd-91c8-c13afd930253")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "30e93421-ef2b-432e-8c0f-62a8861bb3be")
+		(at 110.728125 122.634375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "84ec22db-b2e7-4b41-bbf1-5b5fe7534d8c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66504f65-88ca-4a90-9a64-84a08d26ba82")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60bba6de-396a-4140-985c-4e336407449f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "923f8cee-4413-484e-a2e2-991bad1ba6e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "c0a759a5-2fa1-498d-af47-c839c5d5db02")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "915eadd4-777d-462b-a82e-ae4a0de9528e")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "790f0673-04f4-4b85-aa6c-8e663b6fe3a5")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "9e6e42dc-b859-4070-bcb4-1b8420f58a88")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "c457457f-1820-4bb8-8fc9-e8591cc3407a")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "da28477e-12b2-41ed-88d0-275add6021ed")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "64b529d7-e2d9-4028-8819-4442f6574314")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "1c41a1d0-4f9a-4411-99b2-3f976264f9df")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "7c2df8c4-136d-452e-a6a8-b724f3fc8ab0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "37960958-cd4a-4eb6-8397-7cac301121fd")
+		(at 91.678125 103.584375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3418ab53-d247-4972-95c9-1206d9780262")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ce22dbe-aa8e-4d4a-920b-826e8f68b0fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1200d44-94e8-4151-b938-b2e1e735648c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eeadd30e-be58-49df-aab4-176a9da507be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "17fd9f48-eece-4bdc-a8fe-cf4fee5ece57")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "759b548b-09c7-4426-9734-71e1970f10e2")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "3c5b2a25-0ea0-40c7-b67b-5551dcabb389")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "add8c6f5-7af3-43b0-92ef-416a9f1c56b7")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "c6b0f546-6531-4c6a-939d-3611b77e28c2")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "571d6b1b-694e-4451-9129-b6e981dd1d99")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "ba84c0d8-a6dd-4e8f-8f88-2697203ba320")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5231647e-693d-4fd8-b6c1-1a49b89fe0b3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "68608565-5af0-436b-be78-0862d317bd79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "4fdfb380-846c-4079-ae75-abbb36e0d567")
+		(at 110.728125 103.584375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7fbf9908-af8d-4453-bb76-12eef89f4504")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0077b3ef-0b87-4645-b3ba-8c33b8f55fb7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37d1098d-b470-4945-91ed-caa7c5f7ab47")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "221bf690-0f2e-4e63-80b1-f0105a9d0dc6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "acf6db04-bf0e-4776-b5d8-c9d7bf23237e")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "67bbd7c1-3bb5-4ce5-9052-9be177261ef1")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "36dabde3-3785-426f-955c-662e4f20ffec")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "e5c5c749-4cd3-4b2e-a845-5692cb8aa0f2")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "78f61f35-cf3a-4d1c-bbe6-ddb3fbaa4c8d")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9caaf082-1c2b-4b99-bbe4-3822cb854cda")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "c87c2643-87dc-420d-a2f5-01636f480b3c")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "79338ed4-6256-4838-89ca-48c8f8473719")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "6c1e8a12-773f-4c1d-8bd0-a796f97c52aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "5ac5f5ba-bafc-473e-86ab-c696d0312bb1")
+		(at 186.928125 84.534375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "244760d2-1414-45e7-a0ed-410f532278f8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a5273c4-0a5a-4ae1-b7b4-301179b85ab7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c69a1c78-46ff-4768-bf42-8326b3cafd4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6baedd8a-8675-4a9d-89a1-6a077d94b56c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "fea6818b-90c0-45b6-9b5e-7c5ca49c45dd")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "aa809028-bf03-457f-8708-008da89c8a77")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "cbb88a88-6dcf-4883-97e1-7cc4a232eef6")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "59daee5f-3b01-4a45-b598-c26dac03ad33")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "42627489-14d2-4f0f-ba11-33a0432d041c")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "02ae918d-3cf1-4679-8c15-7c95f4e35f69")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f8bdf164-3c50-4cb1-abfc-5ddd88474205")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9b3fc46d-558b-4970-b4b5-f0fc09876f1c")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2d0a6389-0d75-4c9f-875c-f246f77b16f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "5aed8fd8-58ee-45dd-83b4-f35b2b0bc176")
+		(at 148.828125 122.634375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d1a8a76b-5fb7-4f9e-9d14-551fde7a9e3c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3128ce5c-e9a1-4233-8e91-4bd87157ec63")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78cae252-2609-4444-a181-35584272538f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd52f7e4-0072-4e10-bae5-a471e12c704b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "34e0be97-cc19-4fbc-abbe-e8f0a9256683")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "0a0212e3-a929-4565-838c-ab77ea51dd82")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "ecaa9fab-ac21-4cb4-9193-3d1ecedab37a")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "778be18c-af60-4aa7-9923-c7bd2f96d22c")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "3ff76571-fc83-476c-81d3-5bb4eb9b64ba")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "d074dc95-6d2d-42b7-8f3a-91daef3a08d9")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f22be955-31c8-4520-b14d-a213455fac49")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "4a617b65-f6f8-4bfb-9b07-609972adcd35")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0b109d2d-596f-4251-aa56-8d8f3bd06c75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "5bfeddcf-7d83-4e6e-8f15-29e3e382a924")
+		(at 186.928125 122.634375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f55ccdbb-e54c-4837-a3d0-b3e4a0fcc25b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a77ed36a-0ba2-4b12-a5e3-ad9637d74c5e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c70c132-7653-43ca-8e4a-ef8386c74b8c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49c1e624-8363-4c30-b5c8-495925fcabfb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "c1bdfc52-b27c-4a4c-8500-553cff9d0120")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "eec80464-35ea-4e66-89e1-f3be4c8c54ee")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "11730261-a53e-42d7-8deb-8850245b5ef1")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "8713ae15-bd62-4018-99d6-b64bd7a1fc73")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5774f9b7-2fe9-4ec8-8667-5acc1a07c253")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "51b7d72b-2c4e-4a53-8553-d298a4f73a9a")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "76cb7df6-71f4-4d08-b5aa-7524f1b4cfb3")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "2a7eb9ba-db47-4e38-b595-63cb5e41f0ed")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "3f0c07b4-5da8-4a92-bcd8-71dddd408060")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "670aef0b-dc4e-4676-a509-be26314d75b5")
+		(at 129.778125 65.484375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c7dcf2c9-4805-47c5-9d94-9d8d7474f22a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b779cd8-c1fe-4419-bef5-3a498736b171")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c326ef7-083e-4f17-a685-fea3116990a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be2a723d-9397-4f01-986e-fcf0726e9219")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "6902de73-7396-4cbe-8d7e-4c8563931611")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "f88417bf-342f-4dfc-a411-999b4bb51715")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "15b12e6f-3c7a-4a99-a002-5fd9dafcd995")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "6515a284-ff1a-4bdd-a59d-d79bfa25c16f")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "693e34c9-b17a-41cd-aa56-4c6fee8b08ba")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "3fcbf6e3-c4be-4ef5-b0c6-1a62721d671d")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "771727aa-a14e-47f4-9a5d-06b0ef82274f")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "c20da47f-b2ff-49fe-ab53-eb3ead560f85")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "cc9045d4-e26f-4aa7-8bc2-0a5390a69349")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "7857f591-f9ac-47c2-be90-46b634a4de48")
+		(at 186.928125 65.484375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a0644cf4-e661-4d8b-83f7-6c39cb3b2d34")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eed5c721-dcee-446e-ba45-bf9849ed3617")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9471d70-a02d-4607-90ef-bee2a26a4842")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75ee4092-a1b7-495b-977b-6ab6e585c0ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "941df74e-6bc3-4285-9ecb-ef0ce8169a45")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "0af182d0-ac1b-4684-89d8-c61e370ce439")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "983ede8d-a064-4e00-992d-5c3a73165d22")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "d90cd98c-668b-4edd-ae6f-8e52c22f38cc")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "080d9d6a-9571-44b7-b511-ac358c3b287a")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "891b2de8-9190-4122-95a9-800e3e234cc0")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "54060872-0573-452d-9516-bd9efd5c0c90")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "c00f8bbf-0a04-4517-bd4d-c1eac11975d9")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "62ba4197-3f3b-4eca-acb8-77963f30ea14")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "82e55f95-006a-441e-8e6f-3d8f3fbef7ad")
+		(at 91.678125 65.484375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0a2f1c3c-de4a-4b8b-9b89-ca69097d53c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3588d63d-52fc-4041-801d-5b7f1523b6e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "036b3361-b624-4ab7-9d5c-2d141fa7087b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2db5ae0-ae74-4a16-a395-6bda116ac0be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "b8a08d88-e283-45f2-8d27-ec9eceae49d4")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "7bb547ff-d1ac-4069-a9ef-b9eaed0a9252")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "76a81ad2-24ca-47b1-a271-7dd92d50a5f6")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "eaa50501-e199-4aa4-afe5-1dada9b79cfc")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7197c325-182f-4d99-8490-5828dcce38fa")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "59eff1e5-eec8-4b94-aff4-a586f64eaf1a")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "67f8699b-fde9-4e0d-b7c0-7f4b885a0300")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b6b19f05-384c-4e23-a0ba-db6e0523e973")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "c86c9f8c-827e-4b17-beb1-6323ab2f3e2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "92f8e3e5-c09c-4b4b-a426-99c77fbfc2e6")
+		(at 148.828125 103.584375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "75873cda-9939-4e52-9d98-61e918c100d4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3e5272b-8cef-4c3b-8b1a-52d377041fab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cfdd212-494e-478a-b7b9-db4b500c6c7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ddc6d80b-7fc4-40c1-b500-dab77ee25532")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "bdd75eaa-eb16-49c3-a176-7672df9ce4be")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "21c64b7d-5cd5-4c2e-975a-3b0280d894a7")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "874cbeca-ce5d-411a-a190-27ccc27f6b40")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "5e207f48-330e-4dd5-abb9-7e38df5cb6f0")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b2e84651-318d-491e-b846-2c423213bbad")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b375477c-ca98-4c68-b447-79a03a7729fe")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "01955722-9519-42a0-9ab6-f0b7f29e343f")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "332480c7-1c5f-4ca9-ab18-79ac01fe6144")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "01f4a44c-6317-42c8-9ca7-e8a9bfcf6a82")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "95a03ce3-61da-4d69-af2f-50a7cc817ccf")
+		(at 167.878125 65.484375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2ec41239-3cf9-4c38-b6da-6576d6b58260")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b32d363-aa46-43e2-8720-7f01240a4dad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "414489c9-8e6d-4dc3-b05a-d7fdd8e51b9f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "701157a1-732f-4a39-8b29-33928b2290f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "6e458f5c-f38f-4e6c-a189-f19a488ea7f2")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "280a4391-3d1b-4d0a-bc72-d5d16c1d3772")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "a57d8d24-e353-473b-bdb8-b3a3428b4538")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "12110ad7-2cdc-42c7-9f03-cb7a6bc5fe58")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "366d8fa4-094b-47a0-ab89-d54db31dc9bf")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "d8b8e85a-2484-41b6-aa49-b72710405160")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "4718c670-85ae-440a-a888-37fd340b963c")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "23e043d5-d82a-4d18-8591-54a86eb9b5f3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "3b987edf-9007-476c-a46d-1d4294fa08ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "9fa07c0f-2735-4a8e-99ef-1558f6cef633")
+		(at 129.778125 84.534375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8e60d39c-e3e7-49f4-b581-6f38c9bb5e22")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdb5009a-d935-439a-98a3-9fbb8474e2c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff4ede57-cc32-413b-a7d5-44fa86434ab3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d773e77-3bab-47ea-a9b2-245be944eed4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "7b8d3677-552c-44d1-8449-20a072d4aadb")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "c97b4275-3c3d-43d1-b79f-a8d201d90516")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "174b9766-b465-495d-94b2-768ef8e150e6")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "a8cec45a-e3af-470a-bb26-948cedfe7cb7")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "aa37ca3e-ca0a-409c-8c0e-6df14d41e91c")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f309a2ff-aa5a-4a30-be44-8b6d0324929a")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "ba4e7f7c-7ca6-4a5e-9cc0-7856e2d544e3")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "781dc0ba-176e-43c4-9419-9b60fc9f4c13")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "27e9e775-df35-4371-a120-c7dc2a08c788")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "a2ad37d9-c6f8-47a0-87c4-229fcfce4317")
+		(at 148.828125 65.484375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "38937273-aafd-47c7-ab7c-712e14e0e3cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "588e2de0-b7e3-41ce-95de-2895db2751e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a6f1910-72cb-4c74-8728-3b0fed292291")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e779fa38-e9e2-4188-a91a-b8e94ddaca0d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "02378b24-ff35-4a8c-8b01-0f8cc1c98736")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "f8c776f7-d55f-4ca3-9404-24feae893795")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "fc38dbcc-5dc1-428a-899d-ccf8361eaa1f")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "2a46b04d-8571-4afa-b5b4-7c03b65b59dc")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7467866d-dc28-4583-9350-29bbc65f46cb")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f056aedc-4920-468f-897a-039241ebc62f")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "23b73281-2b79-4100-ad50-b22a295cde1a")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "4b4fd706-6f17-4f0f-8883-dabcded5c46b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "455df0f7-ff5c-4115-861f-b604a50adbb7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "b8649e51-ef8e-4c52-af54-dd1576df56d1")
+		(at 110.728125 84.534375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5b6dd784-2830-418a-b72a-fad198c20fc3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5483a45a-54b3-4cbe-950c-cb557ae324d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "015ac2f9-b2ca-40e0-b4c0-0149abea3d6d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f542f123-d319-4fe2-a34c-c5987bf2f070")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "1dcccd6f-223a-4aef-855f-d0e1af6d5390")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "6950d0ea-b241-4f76-b358-dac1e169d071")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "34345028-84b9-4e83-9169-4a4c22485d15")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "4e58f013-5779-4263-b10c-20ed6d87eb3b")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "370ec26c-51fd-4229-b0b0-92a3d7fd9021")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "becee82e-0f10-44d9-9355-1019740efb34")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7e656fd3-ab87-47de-8720-e14cbc3a9f64")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a6a31d5b-7aa7-4384-bf24-589311cf41fe")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "594adbbc-fe20-4fca-95a9-7d51c4513e7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "bdde43d1-b9fe-4024-9484-a2469d7fe652")
+		(at 91.678125 122.634375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "050e66bb-d127-4280-9e8e-a8b4ea927fe8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe211d1e-7173-4752-a18c-937f7d7d6347")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28ddb4cb-f879-428b-a9da-b9c3df188f3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d6ddf5f-d347-486e-9516-d775f8aed771")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "7f2d2117-6316-42f7-95ce-cb7140f90a33")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "af6f9220-f6d0-4ead-8c63-4776ec6cda20")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "3e2e4926-8012-47c7-b770-0de78849fc6e")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "cd996345-b676-40bd-9892-c6e0dac85880")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a787449b-4246-4240-80a8-8a6ae7c4d4bd")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9594accd-7bb2-4ce5-88ed-b70e4a9d5680")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "d7f179c0-43ae-4785-b17c-8e917183059c")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a28a494a-6b76-41b3-a31c-fec7960a26d1")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2dae5331-a086-4d99-b076-58611586113d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "c0017d58-ddde-4348-8f82-5245fa9592cc")
+		(at 186.928125 103.584375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a61fd31e-9ddd-4b8f-b1c1-e876580f64ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6dfdc463-65d6-443a-b558-8e3602894ca4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e684906d-b488-42d5-8944-f05a8514b1d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1156a43b-c3ce-40a5-8f63-6bb77c5cddaa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "c994f9cc-405a-4115-a446-b70cbd8f4971")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "419fbda3-20e5-4cca-bbb8-0fb5626e899f")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "4d4e6d51-fa8b-42f7-96cd-a9958d7b3dce")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "1b599ea5-ac4c-43ac-96fc-0c9675d71df8")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "460b8008-d587-47be-835c-ec3655dff024")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "1d7fc63e-6a94-4ce2-93d8-6703924f6341")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "4317c9be-5375-497d-8f87-385affbc8a1c")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "1494e6d5-64e4-4418-bf32-4f53a09d57a6")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "05220f61-ef94-4b27-b633-9933f17c2732")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "c894e9d0-fd4f-411d-b060-9d1e80304616")
+		(at 148.828125 84.534375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "60362eac-fab0-424c-8d8f-872dd14ae51b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e7a9b41-7ae6-4bb4-8e9a-b737484adc02")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0548a3ed-1aec-4ec6-9693-f602a2be9507")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cca72cc-faa2-4006-a30d-bb62abad1221")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "42f257d0-e2b4-4691-a78a-2a4ca8b9a4c4")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "4435da5d-9b4d-404f-8182-2082b8e1bba0")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "42108ab5-eafb-4bf8-a5fb-9b3001852171")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "a0a5263c-231c-4d44-8836-d8fe5f591916")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "4e08cbd6-1644-43ab-891a-3285cf9bfdb0")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "489b2410-7149-4bcb-a406-721b8843ed0d")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "4849249d-06f3-48c1-adfb-e58f97bc08d5")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "e58e7471-fcdb-4b3e-96b9-0fca3d416fc6")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "c6031b77-b59c-4c11-9af9-ffbf9f54f2fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "ceed31c3-323e-48fb-adb9-ecb39ca42f2a")
+		(at 167.878125 122.634375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2911ba05-06de-4998-b184-ed5a664a2bc7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc2c7e9a-1982-4daf-88a0-4839f165de48")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c01feee8-9025-42b3-a229-fd86c098e0fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adba3204-d95e-4170-979e-7bd5c8539590")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "df8a2a3a-44ef-451f-b92a-6c582e14d43e")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "42671b15-13d0-4efa-9b9a-02ce370ab393")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "8e16e8aa-05c1-4c1b-8fd4-e83ae60cd921")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "3f41e750-624a-473e-9d66-11afc4b89265")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "07cfe74c-a9d8-4be8-963f-1347a8ff1963")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "87c45a1b-fd4b-403a-820d-745062c37560")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b6ab7b24-180e-4de8-8947-066e19c36fa4")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "352271c2-8398-44e1-a0e5-6cde7c5564ce")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "06d2ca49-4bfb-42c8-83a1-117ed25c63e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "ebeb0186-37cd-42cb-95a0-a959d1a12858")
+		(at 110.728125 65.484375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "72c8a859-cc71-4d7f-b028-9b11d2df17e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1ce3e15-ee75-4bb2-bca8-120430a6db9d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "106c635f-9e67-47e1-9602-461f300cb9ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9ce59f7-a930-4c36-9e19-e177b4f68ff3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "7a928d4d-1ce8-4a12-881a-acae94abf687")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "31b7b4bf-bb4c-4916-8990-90ed37f7392a")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "43963128-043f-46f6-8e8f-32810f190402")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "e09a20c7-3e99-4f29-9300-5cb59c949adb")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "8349093d-6acb-4c97-80c2-337158608e31")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "e6c47a13-b9e4-4af9-8c78-5d26b9cfe39b")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a3ac6a65-fe23-4b66-8564-0aa7a0b65273")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "6ef1eac2-34b9-48f6-b50a-2a39512bff47")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "aab2a36e-2c69-4c56-82c6-dd2741d50b49")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "edf724f1-ae11-4c76-b679-a417897b7b62")
+		(at 167.878125 84.534375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5db67669-4225-4d56-a64a-84e08b9c8397")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39436aff-3993-43bb-b978-52a20af2ef2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "991639e5-1c5d-4b55-9c0a-20e2f3712cd3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "986f6ab0-894f-421e-bb83-9adbb85d7d47")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "8e65e44f-2465-4637-b0ad-19ebe3f23ab7")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "d7b71345-3429-44cb-acbe-aaa812e39d13")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "28fa5884-140a-4ff2-9450-af290e5de9c2")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "4594d7f0-d365-460d-864b-dba4ef617278")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "845de686-0e32-4db0-a192-441ca1243e78")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9c746cd9-393b-4d4b-b511-1b1205e4a7ad")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "83733ef3-3f1a-4269-92ee-d070044a99f7")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5dfd99da-412d-4492-b19b-9532f198656a")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2e2b8cd4-70f3-44b5-8e22-60f676ffb6a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "ScottoKeebs_Cutout:Cutout_MX_1.00u"
+		(layer "F.Cu")
+		(uuid "f8444934-5e33-4822-9292-f30581f2926e")
+		(at 129.778125 122.634375)
+		(descr "MX keyswitch plate cutout 1.00u")
+		(tags "MX Keyboard Keyswitch Switch Plate Cutout Keycap 1.00u")
+		(property "Reference" "REF**"
+			(at 0 -8 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d4bfeab8-264a-4344-a734-82072be5b08b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CUTOUT_MX_1.00u"
+			(at 0 8 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acbceb34-25d1-45c3-a60a-3450121bcb79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c29c5fe-b0f4-4da9-9716-696a3194e2c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4841ff8-b6f0-4f6f-9dfb-382424f69bab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -9.525 -9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "c075522e-15bd-427b-b8f9-a7658103beda")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "3e2e317d-1c64-44c1-8ab2-d256ea87527e")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "86dc3e0e-bd05-47e2-a186-90f40f511d04")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "ff8f1e9b-5fee-4c8b-b05c-0dd3f9d1cdff")
+		)
+		(fp_line
+			(start -7 -7)
+			(end -7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "ff938fc9-8ade-4415-b187-f5c881cad45e")
+		)
+		(fp_line
+			(start -7 7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "3c770742-798c-43b2-b2f8-d6418dba49ec")
+		)
+		(fp_line
+			(start 7 -7)
+			(end -7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "3a6b976c-6c95-479b-99e1-9d5372268135")
+		)
+		(fp_line
+			(start 7 7)
+			(end 7 -7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9f9b6e48-f806-4510-ae0e-f65acf922360")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "3032ed54-8a4b-44b8-a3c8-53a60e05e5d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libraries/3dmodels/ScottoKeebs_Cutout.3dshapes/MX_Cutout.step"
+			(offset
+				(xyz 0 0 -5.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(gr_arc
+		(start 82.153075 58.340609)
+		(mid 82.850541 56.656798)
+		(end 84.534369 55.959375)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5ef8b166-98cb-4301-85ea-775078b094eb")
+	)
+	(gr_line
+		(start 82.153125 129.778125)
+		(end 82.153125 58.340625)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e45ed909-f3fe-438c-bd9e-1a60f8484640")
+	)
+	(gr_line
+		(start 84.5343 55.959375)
+		(end 194.071875 55.959375)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "38bb5648-6438-4564-8a80-75580765f520")
+	)
+	(gr_arc
+		(start 84.534375 132.159375)
+		(mid 82.850609 131.461926)
+		(end 82.153125 129.778175)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "cd671c9a-1915-487a-a323-868aaebbac69")
+	)
+	(gr_circle
+		(center 101.203125 75.009375)
+		(end 102.39375 75.009375)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "547b95df-5f7b-49e6-97d1-575b81be6f3a")
+	)
+	(gr_circle
+		(center 101.203125 113.109375)
+		(end 102.39375 113.109375)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "007d91bb-5eed-44f5-acdc-aa7631a619aa")
+	)
+	(gr_circle
+		(center 158.353125 75.009375)
+		(end 159.54375 75.009375)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "9661e95a-b8b7-4c97-a786-08f993de2577")
+	)
+	(gr_circle
+		(center 177.403125 113.109375)
+		(end 178.59375 113.109375)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "c7d89ab1-f182-4bee-b6e9-c6d14b622253")
+	)
+	(gr_arc
+		(start 194.07185 55.959375)
+		(mid 195.755616 56.656855)
+		(end 196.453025 58.34065)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a8da343a-cc2a-4b6e-9a23-44dd0adf008c")
+	)
+	(gr_line
+		(start 194.071875 132.159375)
+		(end 84.534375 132.159375)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8c2e7ea4-0e89-4df8-87bd-82f6f505c42a")
+	)
+	(gr_line
+		(start 196.453125 58.340625)
+		(end 196.453125 129.778125)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "61806841-7e32-459f-a61a-7b0ba5af95fc")
+	)
+	(gr_arc
+		(start 196.453125 129.778125)
+		(mid 195.755655 131.461891)
+		(end 194.071875 132.159325)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1023229f-11be-4159-9e08-4272d24d6e3b")
+	)
+	(embedded_fonts no)
+)

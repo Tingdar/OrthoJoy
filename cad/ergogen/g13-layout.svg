@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="510" viewBox="-74 -34 174 111">
+  <title>G13-toetsindeling voor een MX-keypad met KY-023</title>
+  <rect x="-74" y="-34" width="174" height="111" rx="3" fill="#121821" />
+  <rect x="-66.15" y="-28.05" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="-57.15" y="-17.65" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G1</text>
+  <rect x="-47.1" y="-28.05" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="-38.1" y="-17.65" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G2</text>
+  <rect x="-28.05" y="-28.05" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="-19.05" y="-17.65" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G3</text>
+  <rect x="-9.0" y="-28.05" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="0.0" y="-17.65" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G4</text>
+  <rect x="10.05" y="-28.05" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="19.05" y="-17.65" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G5</text>
+  <rect x="29.1" y="-28.05" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="38.1" y="-17.65" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G6</text>
+  <rect x="48.15" y="-28.05" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="57.15" y="-17.65" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G7</text>
+  <rect x="-66.15" y="-9.0" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="-57.15" y="1.4" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G8</text>
+  <rect x="-47.1" y="-9.0" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="-38.1" y="1.4" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G9</text>
+  <rect x="-28.05" y="-9.0" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="-19.05" y="1.4" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G10</text>
+  <rect x="-9.0" y="-9.0" width="18" height="18" rx="1.5" fill="#214747" stroke="#75d9c7" stroke-width="0.3" />
+  <text x="0.0" y="0" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G11</text>
+  <text x="0.0" y="4.8" font-size="2.8" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">Spring</text>
+  <rect x="10.05" y="-9.0" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="19.05" y="1.4" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G12</text>
+  <rect x="29.1" y="-9.0" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="38.1" y="1.4" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G13</text>
+  <rect x="48.15" y="-9.0" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="57.15" y="1.4" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G14</text>
+  <rect x="-47.1" y="10.05" width="18" height="18" rx="1.5" fill="#214747" stroke="#75d9c7" stroke-width="0.3" />
+  <text x="-38.1" y="19.05" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G15</text>
+  <text x="-38.1" y="23.85" font-size="2.8" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">Shift</text>
+  <rect x="-28.05" y="10.05" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="-19.05" y="20.45" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G16</text>
+  <rect x="-9.0" y="10.05" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="0.0" y="20.45" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G17</text>
+  <rect x="10.05" y="10.05" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="19.05" y="20.45" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G18</text>
+  <rect x="29.1" y="10.05" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="38.1" y="20.45" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G19</text>
+  <rect x="-37.575" y="29.1" width="18" height="18" rx="1.5" fill="#214747" stroke="#75d9c7" stroke-width="0.3" />
+  <text x="-28.575" y="38.1" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G20</text>
+  <text x="-28.575" y="42.9" font-size="2.8" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">Ctrl</text>
+  <rect x="-18.525" y="29.1" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="-9.525" y="39.5" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G21</text>
+  <rect x="0.525" y="29.1" width="18" height="18" rx="1.5" fill="#263343" stroke="#64788c" stroke-width="0.3" />
+  <text x="9.525" y="39.5" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">G22</text>
+  <rect x="44.0" y="31.0" width="38" height="38" rx="2" fill="#21374e" stroke="#88b8ee" stroke-width="0.35" stroke-dasharray="1.4 1" />
+  <circle cx="63" cy="50" r="5" fill="none" stroke="#88b8ee" stroke-width="0.4" />
+  <text x="63" y="60" font-size="4" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">KY-023</text>
+  <text x="63" y="65" font-size="2.8" font-family="sans-serif" text-anchor="middle" fill="#f1f5f9">WASD</text>
+</svg>

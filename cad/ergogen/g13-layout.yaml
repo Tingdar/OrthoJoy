@@ -1,0 +1,108 @@
+# Linkerhand-keypad met G13-toetsnummering.
+# G13 is het nulpunt. X loopt naar rechts, Y naar boven. Maten in mm.
+units:
+  pitch: U
+  cap: 18
+  mx_cutout: 14
+  # Voorlopige ruimte rond de stick, inclusief bewegingsruimte voor de duim.
+  # Meet de eigen KY-023 voordat je gaten of bevestigingen tekent.
+  stick_x: 2.5*pitch
+  stick_y: -2.5*pitch
+  stick_space: 38.10
+
+points:
+  key:
+    spread: pitch
+    width: cap
+    height: cap
+  zones:
+    number:
+      anchor.shift: [-2 * pitch, 2 * pitch]
+      key:
+        name: '{{col.name}}'
+        tags: [mx]
+      columns:
+        G1: {}
+        G2: {}
+        G3: {}
+        G4: {}
+        G5: {}
+    top:
+      anchor.shift: [-2 * pitch, pitch]
+      key:
+        name: '{{col.name}}'
+        tags: [mx]
+      columns:
+        G6: {}
+        G7: {}
+        G8: {}
+        G9: {}
+        G10: {}
+    home:
+      anchor.shift: [-2 * pitch, 0]
+      key:
+        name: '{{col.name}}'
+        tags: [mx]
+      columns:
+        G11: {}
+        G12: {}
+        G13: {key.action: jump}
+        G14: {}
+        G15: {}
+    lower:
+      anchor.shift: [-2 * pitch, -pitch]
+      key:
+        name: '{{col.name}}'
+        tags: [mx]
+      columns:
+        G16: {key.action: shift}
+        G17: {}
+        G18: {}
+        G19: {}
+        G20: {}
+    bottom:
+      anchor.shift: [-2*pitch, -2 * pitch]
+      key:
+        name: '{{col.name}}'
+        tags: [mx]
+      columns:
+        G21: {key.action: ctrl}
+        G22: {}
+        G23: {}
+        G24: {}
+    thumb:
+      anchor.shift: [pitch, -3*pitch]
+      key:
+        name: '{{col.name}}'
+        tags: [mx]
+      columns:
+        G25: {}
+        G26: {key.shift: [0, -pitch]}
+    joystick:
+      anchor.shift: [stick_x, stick_y]
+      key:
+        width: stick_space
+        height: stick_space
+        action: wasd
+
+outlines:
+  keycaps:
+    - what: rectangle
+      where: mx
+      size: cap
+      corner: 1.5
+  mx_cutouts:
+    - what: rectangle
+      where: mx
+      size: mx_cutout
+  joystick_space:
+    - what: rectangle
+      where: joystick
+      size: stick_space
+  layout:
+    - what: outline
+      name: keycaps
+      operation: stack
+    - what: outline
+      name: joystick_space
+      operation: stack
