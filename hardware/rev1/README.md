@@ -1,5 +1,5 @@
 # OrthoJoy Rev 1
 
-Dit is de eerste PCB-revisie van OrthoJoy, waarvan fysieke printplaten zijn gemaakt. Open [OrthoJoy-Rev1.kicad_pro](OrthoJoy-Rev1.kicad_pro) in KiCad. De oorspronkelijke GenCAD-export staat in [exports](exports).
+This is the first OrthoJoy PCB revision that was fabricated. Open [OrthoJoy-Rev1.kicad_pro](OrthoJoy-Rev1.kicad_pro) in KiCad. The original GenCAD export is in [exports](exports).
 
-De projecttabellen verwijzen naar de meegeleverde footprint- en symboolbibliotheken. Het originele Pro Micro-3D-model ontbreekt. De pinout en firmware voor deze revisie moeten afzonderlijk worden gecontroleerd.
+The project library tables point to the included footprint and symbol libraries. The original Pro Micro 3D model is missing. Verify the pinout and firmware separately for this revision.

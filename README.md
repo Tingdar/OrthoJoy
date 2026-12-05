@@ -1,24 +1,24 @@
 # OrthoJoy
 
-OrthoJoy is een bedrade ortholineaire gamingkeypad met 24 MX-toetsen en een KY-023-duimjoystick. De joystick stuurt standaard WASD. De gefotografeerde uitvoering is handbedraad en gebruikt een ATmega32U4 Pro Micro op 5 V / 16 MHz.
+OrthoJoy is a wired ortholinear gaming keypad with 24 MX keys and a KY-023 thumb joystick. The joystick sends WASD by default. The photographed build is handwired and uses a 5 V / 16 MHz ATmega32U4 Pro Micro.
 
-![OrthoJoy van voren](docs/photos/front.jpeg)
+![OrthoJoy front view](docs/photos/front.jpeg)
 
-[Binnenkant](docs/photos/inside.jpeg) · [Zijkant](docs/photos/side.jpeg)
+[Inside](docs/photos/inside.jpeg) · [Side view](docs/photos/side.jpeg)
 
-| Onderdeel | Map |
+| Component | Folder |
 | --- | --- |
-| FreeCAD-behuizing, DXF en Ergogen-layout | [cad](cad) |
-| KiCad-ontwerp voor PCB en switchplate (in ontwikkeling) | [hardware](hardware) |
-| Eerste gefabriceerde PCB-revisie | [OrthoJoy Rev 1](hardware/rev1) |
-| QMK- en Vial-broncode, HEX-bestanden en pinout | [firmware](firmware/README.md) |
+| FreeCAD case, DXF and Ergogen layout | [cad](cad) |
+| KiCad PCB and switch plate design (work in progress) | [hardware](hardware) |
+| First fabricated PCB revision | [OrthoJoy Rev 1](hardware/rev1) |
+| QMK and Vial source code, HEX files and pinout | [firmware](firmware/README.md) |
 
-## KiCad (in ontwikkeling)
+## KiCad (work in progress)
 
-De PCB en switchplate van de huidige versie zijn werk in uitvoering. De foto’s tonen het handbedrade prototype.
+The PCB and switch plate for the current version are still in development. The photos show the handwired prototype.
 
-Open de PCB en switchplate via hun eigen `.kicad_pro`-bestand. De projecttabellen verwijzen naar de bibliotheken in `hardware/libraries`. Het 3D-model van de Pro Micro ontbreekt. Voor 3D-previews van losse footprints in de bibliotheekeditor kun je de KiCad-padvariabele `ORTHOJOY_LIBRARIES` naar `hardware/libraries` laten wijzen.
+Open the PCB and switch plate using their respective `.kicad_pro` files. The project library tables point to `hardware/libraries`. The Pro Micro 3D model is missing. To preview individual footprints in the library editor, set the KiCad path variable `ORTHOJOY_LIBRARIES` to the location of `hardware/libraries`.
 
 ## Firmware
 
-Gebruik voor de gefotografeerde uitvoering de **16 MHz**-firmware. Raadpleeg de [firmware-instructies](firmware/README.md) voor de pinout, Vial en het flashen.
+Use the **16 MHz** firmware for the photographed build. See the [firmware instructions](firmware/README.md) for the pinout, Vial and flashing.

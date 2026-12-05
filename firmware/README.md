@@ -1,44 +1,44 @@
-# OrthoJoy · QMK en Vial
+# OrthoJoy · QMK and Vial
 
-Voor de handbedrade 5×5-matrix en KY-023 op een ATmega32U4 Pro Micro met Caterina. De matrix bevat 24 MX-switches. De joystickklik op B5 vult positie R5C5 in de firmware.
+This firmware is for the handwired 5×5 matrix and KY-023 on an ATmega32U4 Pro Micro with the Caterina bootloader. The matrix contains 24 MX switches. The joystick click on B5 occupies position R5C5 in the firmware.
 
-| Signaal | Pro Micro | QMK |
+| Signal | Pro Micro | QMK |
 |---|---|---|
 | R1–R5 | 4, 5, 6, 7, 8 | D4, C6, D7, E6, B4 |
 | C1–C5 | 10, 14, 15, 16, A2 | B6, B3, B1, B2, F5 |
 | VRx / VRy | A0 / A1 | F7 / F6 |
 | SW | 9 | B5 |
-| KY-023 voeding | VCC / GND | |
+| KY-023 power | VCC / GND | |
 
-De standaard is `COL2ROW` (diodes met de streep naar de rij). Zit de streep naar de kolom, wijzig dan `diode_direction` in `gamepad_g13/keyboard.json` naar `ROW2COL` en bouw opnieuw. De joystickklik gebruikt een interne pull-up en verwacht dat SW bij indrukken met GND wordt verbonden.
+The default is `COL2ROW` (diode stripe toward the row). If the stripe faces the column, change `diode_direction` in `gamepad_g13/keyboard.json` to `ROW2COL` and rebuild. The joystick click uses an internal pull-up and expects SW to connect to GND when pressed.
 
-## Toetsen
+## Default keys
 
-| Rij | C1 | C2 | C3 | C4 | C5 |
+| Row | C1 | C2 | C3 | C4 | C5 |
 |---|---|---|---|---|---|
 | 1 | 1 | 2 | 3 | 4 | 5 |
 | 2 | Q | E | R | T | Y |
-| 3 | F | G | Spatie | H | J |
-| 4 | Linker Shift | Z | X | C | V |
-| 5 | Linker Ctrl | B | N | M | Tab (joystickklik) |
+| 3 | F | G | Space | H | J |
+| 4 | Left Shift | Z | X | C | V |
+| 5 | Left Ctrl | B | N | M | Tab (joystick click) |
 
-Standaard stuurt de joystick WASD als ingedrukte toetsen. Laat de stick los bij het aansluiten van USB zodat de firmware zijn middenpositie kan uitlezen. Beweegt een as omgekeerd, wissel het teken van de bijbehorende `STICK_X_DIRECTION` of `STICK_Y_DIRECTION` in `config.h` en bouw opnieuw. Pinnen 2 en 3 zijn vrij voor het toekomstige LCD.
+By default, the joystick sends WASD as held keys. Leave the stick centered when connecting USB so the firmware can read its resting position. If an axis is inverted, reverse the sign of the corresponding `STICK_X_DIRECTION` or `STICK_Y_DIRECTION` in `config.h` and rebuild. Pins 2 and 3 are free for a future LCD.
 
-## Flashen
+## Flashing
 
-Kies de HEX die overeenkomt met de **klokfrequentie** van je bord. Standaard Pro Micro-varianten zijn 5 V/16 MHz en 3,3 V/8 MHz. Controleer het opschrift of de gemeten VCC als je de variant nog niet weet.
+Choose the HEX file that matches your board's **clock frequency**. Standard Pro Micro variants are 5 V / 16 MHz and 3.3 V / 8 MHz. If you are unsure which you have, check the board markings or measure VCC.
 
-Voer bijvoorbeeld vanuit deze map het volgende uit voor 16 MHz (gebruik voor 8 MHz `gamepad-g13-8mhz.hex`):
+From this directory, run the following for 16 MHz. For 8 MHz, use `gamepad-g13-8mhz.hex`.
 
 ```bash
 qmk flash -bl avrdude gamepad-g13-16mhz.hex
 ```
 
-Breng daarna op de Pro Micro kort **RST** en **GND** samen om Caterina te starten. Bij een bootloader met een korte wachttijd kan tweemaal kort resetten nodig zijn.
+Briefly short **RST** to **GND** on the Pro Micro to start Caterina. If the bootloader window is short, you may need to reset twice in quick succession.
 
-## Opnieuw bouwen
+## Building from source
 
-Kopieer de bronmap vanuit de OrthoJoy-projectmap naar je QMK-checkout:
+From the OrthoJoy project root, copy the source directory into your QMK checkout and build it.
 
 ```bash
 cp -a firmware/gamepad_g13 ~/qmk_firmware/keyboards/
@@ -46,20 +46,20 @@ cd ~/qmk_firmware
 make gamepad_g13:default
 ```
 
-Voor 8 MHz doe je eerst `make clean` en bouw je met `make gamepad_g13:default F_CPU=8000000`. QMK schrijft in beide gevallen `gamepad_g13_default.hex`. Voeg op de hier gebruikte QMK-checkout zo nodig `EXTRAFLAGS=-Wno-error=unused-but-set-variable` toe als AVR-GCC stopt op de bestaande LUFA-waarschuwing over `ConfigSuccess`.
+For 8 MHz, run `make clean` first, then build with `make gamepad_g13:default F_CPU=8000000`. Both builds produce `gamepad_g13_default.hex`. If AVR-GCC stops on the existing LUFA warning about `ConfigSuccess`, add `EXTRAFLAGS=-Wno-error=unused-but-set-variable` to the build command.
 
 ## Vial
 
-De Vial-versie ondersteunt vier lagen. De 24 MX-toetsen, de joystickklik en de vier joystickrichtingen zijn per laag aanpasbaar in Vial. Het richtingskruis rechts naast de toetsen start met W, A, S en D. Sla je huidige indeling in Vial op vóór het flashen. De nieuwe matrix heeft een extra virtuele rij, waardoor de firmware de opgeslagen keymap opnieuw initialiseert. De standaardpinout en de dioderichting zijn dezelfde als in de gewone QMK-versie.
+The Vial build supports four layers. The 24 MX keys, joystick click and four joystick directions can be remapped on each layer. The directional pad to the right of the keys defaults to W, A, S and D. Save your current Vial layout before flashing. The extra virtual matrix row causes the firmware to reinitialize the stored keymap. The default pinout and diode direction match the standard QMK build.
 
-Flash vanuit deze map met:
+From this directory, run:
 
 ```bash
 qmk flash -bl avrdude gamepad-g13-vial-16mhz.hex
 ```
 
-Gebruik voor een Pro Micro op 8 MHz `gamepad-g13-vial-8mhz.hex`. Start Caterina met RST en GND. Voor functies waarvoor Vial om ontgrendeling vraagt, hou je de fysieke toetsen **rechtsboven** en **linksonder** ingedrukt wanneer Vial die aanduidt.
+For an 8 MHz Pro Micro, use `gamepad-g13-vial-8mhz.hex`. Start Caterina by shorting RST to GND. When Vial prompts you to unlock the keypad, hold the physical **top-right** and **bottom-left** keys.
 
-Bouw de Vial-keymap vanuit je **Vial-QMK**-checkout met `make gamepad_g13:vial` nadat je dezelfde bronmap naar de map `keyboards/` van die checkout hebt gekopieerd. Gebruik na een schone build `F_CPU=8000000` voor de 8 MHz-versie. Op de gebruikte Vial-QMK-checkout met de lokale AVR-GCC werd gebouwd met `EXTRAFLAGS='-include avr/io.h -Wno-error=unused-but-set-variable'`.
+To build the Vial keymap, copy the same source directory into `keyboards/` in your **Vial-QMK** checkout and run `make gamepad_g13:vial`. For 8 MHz, clean the build first and add `F_CPU=8000000`. The build on the original Vial-QMK checkout with local AVR-GCC used `EXTRAFLAGS='-include avr/io.h -Wno-error=unused-but-set-variable'`.
 
-De opties QMK Settings, Tap Dance, Combo en Key Override zijn in deze build uitgeschakeld. Gewone toets- en laagwijzigingen blijven beschikbaar.
+This build disables QMK Settings, Tap Dance, Combo and Key Override. Key and layer remapping remain available.
