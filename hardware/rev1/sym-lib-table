@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "keebio") (type "Legacy") (uri "${KIPRJMOD}/libraries/keebio.lib") (options "") (descr ""))
+  (lib (name "marbastlib-mx") (type "KiCad") (uri "${KIPRJMOD}/libraries/marbastlib-mx.kicad_sym") (options "") (descr ""))
+)
